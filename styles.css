@@ -82,6 +82,15 @@ body {
   margin: 0;
 }
 
+.prompt {
+  font-family: var(--serif);
+  font-size: clamp(1.12rem, 2.2vw, 1.3rem);
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 52ch;
+  margin: 1.75rem 0 0;
+}
+
 .footer {
   padding-top: 1.25rem;
   border-top: 1px solid var(--rule);
